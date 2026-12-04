@@ -1,0 +1,9 @@
+.env
+.env.*
+auth.json
+*.pem
+*.key
+logs/*
+!logs/README.md
+tasks/records/*
+!tasks/records/README.md
