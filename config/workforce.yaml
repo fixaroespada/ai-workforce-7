@@ -1,0 +1,19 @@
+project:
+  name: AI-WORKFORCE-7
+  edition: free-first
+  timezone: Asia/Kuala_Lumpur
+  command_center: Telegram
+architecture:
+  orchestrator: true
+  specialist_roles: [research, marketing, developer, data-analyst, creative, operations-qa]
+  execution_mode: hermes-task-delegation
+  persistent_independent_agents: false
+policy:
+  approval_for_external_actions: true
+  approval_for_paid_usage: true
+  secrets_in_logs: false
+  default_language: ms-MY
+budget:
+  target_monthly_myr: 100
+  new_paid_services_allowed: false
+  free_first: true
